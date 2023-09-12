@@ -10,19 +10,19 @@ Sprint velocity:
 
 Tools used
 * Frontend
-* * React.js
-* * HTML
-* * CSS
-* * Sass
+  * React.js
+  * HTML
+  * CSS
+  * Sass
 * Backend
-* * Python
-* * Flask
+  * Python
+  * Flask
 * Database
-* * MongoDB
+  * MongoDB
 * Project collaboration
-* * GitHub
-* * GroupMe
-* * Google Drive
-* * Slack
+  * GitHub
+  * GroupMe
+  * Google Drive
+  * Slack
 Implementation methods
 * We will be using the Agile methodology to implement the project. This will involve weekly scrums with stakeholders and all team members to allow for flexibility and constant progress updates.
