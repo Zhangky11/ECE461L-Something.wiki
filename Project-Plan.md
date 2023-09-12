@@ -24,5 +24,6 @@ Tools used
   * GroupMe
   * Google Drive
   * Slack
+
 Implementation methods
 * We will be using the Agile methodology to implement the project. This will involve weekly scrums with stakeholders and all team members to allow for flexibility and constant progress updates.
