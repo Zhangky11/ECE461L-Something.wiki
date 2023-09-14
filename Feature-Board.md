@@ -11,3 +11,7 @@
 * A display area which shows the availability of HWSet1 and HWSet2
 * A database where the HW information can be stored and can be retrieved from
 * A display area which shows how many units of HWSet1 and HWSet2 user wants to checkout and later check-in
+
+**Technical Debt**
+* Python is generally slower compared to some other programming languages. Without proper optimization, it can lead to performance issues under high loads, requiring additional work to enhance performance. Also, Python is bad at memory management.
+* MongoDB's flexibility in handling schemaless data can lead to challenges in maintaining data integrity and consistency over time.
